@@ -1,0 +1,10 @@
+Unit,Unit Type,Respondents,Confirmed 10/10 Scores,Exact Scores Pending,Known Correct Answers,Known Answer Records,Accuracy
+CIC,College,10,10,0,1000,1000,100.0%
+COE,College,10,8,2,960,1000,96.0%
+CED,College,10,9,1,990,1000,99.0%
+CAS,College,10,9,1,970,1000,97.0%
+CBA,College,10,7,3,940,1000,94.0%
+REG,Office,No Data,No Data,No Data,No Data,No Data,No Data
+FIN,Office,No Data,No Data,No Data,No Data,No Data,No Data
+HRM,Office,No Data,No Data,No Data,No Data,No Data,No Data
+TOTAL,All participating colleges,50,43,7,4860,5000,97.2%
